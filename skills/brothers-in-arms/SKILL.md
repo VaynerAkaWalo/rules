@@ -3,7 +3,7 @@ name: brothers-in-arms
 description: Use before you share a pull or merge request link or call it ready to merge.
 ---
 
-Prefer GPT 6.2 Sol with medium effort, and fall back to another comparable non-Claude model from another provider if needed. Never use a Claude model or the Claude provider as the reviewer.
+Prefer GPT 6.2 Sol with medium effort, and fall back to another comparable model from another provider if needed.
 
 After you start a reviewer, shortly verify that it actually began working. If there is no sign of work, abort it even if the tool suggests waiting and retry with a fallback model. Keep using a reviewer that started cleanly for the rest of the review loop instead of retrying one that stalled.
 
