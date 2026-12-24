@@ -3,7 +3,9 @@ name: brothers-in-arms
 description: Use before you share a pull or merge request link or call it ready to merge.
 ---
 
-Use GPT 6.2 Sol with medium effort. When Codex is out of quota, use Grok 4.7 with high effort instead. Never use a Claude model as the reviewer.
+Prefer GPT 6.2 Sol with medium effort, and fall back to another comparable model from another provider if needed.
+
+After you start a reviewer, shortly verify that it actually began working. If there is no sign of work, abort it even if the tool suggests waiting and retry with a fallback model. Keep using a reviewer that started cleanly for the rest of the review loop instead of retrying one that stalled.
 
 The first review covers the whole PR, and later ones only the new commits plus the findings you declined and why. Skip a review when the new commits were dictated by the user or don't change behavior, and say so.
 
