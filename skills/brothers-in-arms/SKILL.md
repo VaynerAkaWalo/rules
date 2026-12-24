@@ -3,9 +3,9 @@ name: brothers-in-arms
 description: Use before you share a pull or merge request link or call it ready to merge.
 ---
 
-Prefer GPT 6.2 Sol with medium effort, and fall back to another comparable non-Claude model from another provider if needed. Never use a Claude model as the reviewer.
+Prefer GPT 6.2 Sol with medium effort, and fall back to another comparable non-Claude model from another provider if needed. Never use a Claude model or the Claude provider as the reviewer.
 
-After you start a reviewer, verify shortly that it actually began working rather than leaving it async immediately. If there is no sign of work, abort it even if the tool suggests waiting, switch to a fallback model, and stay on it for the rest of the review loop. Once it is running, let it finish asynchronously without polling.
+After you start a reviewer, shortly verify that it actually began working. If there is no sign of work, abort it even if the tool suggests waiting and retry with a fallback model. Keep using a reviewer that started cleanly for the rest of the review loop instead of retrying one that stalled.
 
 The first review covers the whole PR, and later ones only the new commits plus the findings you declined and why. Skip a review when the new commits were dictated by the user or don't change behavior, and say so.
 
