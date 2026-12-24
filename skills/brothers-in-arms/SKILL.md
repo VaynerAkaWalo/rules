@@ -3,9 +3,9 @@ name: brothers-in-arms
 description: Use before you share a pull or merge request link or call it ready to merge.
 ---
 
-Use GPT 6.2 Sol through Codex with medium effort. When Codex is out of quota, use Grok 4.7 with high effort instead, and stay on Grok 4.7 for the rest of the review loop. Never use a Claude model as the reviewer.
+Use GPT 6.2 Sol with medium effort, or Grok 4.7 with high effort when Codex is unavailable. Never use a Claude model as the reviewer.
 
-Because Codex can stall on an empty 5h quota instead of failing fast, wait briefly on start (up to 45 seconds where the delegate tool supports a bounded wait) rather than leaving it async immediately. If it has not started running by then or is stuck retrying a rate limit, cancel it and switch to Grok 4.7 even if the tool suggests waiting for completion; once it is running, let it finish asynchronously without polling.
+After you start a reviewer, verify shortly that it actually began working rather than leaving it async immediately. If there is no sign of work, abort it even if the tool suggests waiting, switch to the fallback or another comparable non-Claude model, and stay on it for the rest of the review loop. Once it is running, let it finish asynchronously without polling.
 
 The first review covers the whole PR, and later ones only the new commits plus the findings you declined and why. Skip a review when the new commits were dictated by the user or don't change behavior, and say so.
 
